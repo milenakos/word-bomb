@@ -1,2 +1,4 @@
-tinydb
-discord.py
+asyncpg
+discord.py[speed]
+winuvloop
+aiohttp
